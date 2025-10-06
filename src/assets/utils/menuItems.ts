@@ -1,4 +1,4 @@
-import { Siren, Compass, Eye, Telescope, Hammer, Headset, Cctv, Focus, Gem, SunMoon, Radar, MonitorDot, ShieldHalf, Star, Video } from "lucide-react";
+import { Compass, Eye, Telescope, Gem, ShieldHalf, Star } from "lucide-react";
 
 
 export const menuItems = [
@@ -17,15 +17,37 @@ export const menuItems = [
         description: "Encuentra el plan que mejor se adapte a tus necesidades y presupuesto.",
         linkTo: "/paquetes",
         options: [
-            { label: "Plan Básico Bronce", href: "/paquetes#plan-bronce", description: "Soluciones de seguridad esenciales para hogares pequeños.", icon: ShieldHalf },
-            { label: "Plan Básico Plata", href: "/paquetes#plan-plata", description: "Seguridad robusta y escalable para pequeños negocios y hogares.", icon: Star },
-            { label: "Plan Básico Oro", href: "/paquetes#plan-oro", description: "La máxima protección con funcionalidades avanzadas.", icon: Gem },
-        ],
+            {
+                label: "Asesoría Legal Personal",
+                href: "/paquetes#Servicios",
+                description: "Apoyo legal integral para personas y familias en temas civiles, laborales, patrimoniales y más.",
+                icon: ShieldHalf
+            },
+            {
+                label: "Servicios Legales para Empresas",
+                href: "/paquetes#asesoriaLegalEmpresarial",
+                description: "Asesoría jurídica especializada para cubrir las obligaciones y necesidades legales de tu empresa.",
+                icon: Star
+            },
+            {
+                label: "Consultoría Jurídica Individual",
+                href: "/paquetes#serviciosLegalIndividual",
+                description: "Soluciones legales estratégicas para empresas grandes y corporaciones con operaciones complejas.",
+                icon: Gem
+            }
+        ]
+    },
+
+    {
+        title: "SAS",
+        linkTo: "/constitucion-SAS",
     },
 
     {
         title: "Blog",
         linkTo: "/blog",
     },
+
+
 
 ];
