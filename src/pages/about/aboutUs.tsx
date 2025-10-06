@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { scrollToHashOnLoad } from "../../assets/utils/scrollUtils.ts";
 import ContactSection from "../../components/Sections/contactSection.tsx"; // Importa el componente
 import { ContactSectionProps } from "../../interface/contactProps"; // Importa la interfaz
-import VideoHero from "../../components/Sections/videoHero.tsx"; // Import the VideoHero component
+import VideoHero from "../../components/Hero/videoHero.tsx"; // Import the VideoHero component
 import { VideoHeroProps } from "../../interface/HerovideoProps.ts"; // Import its interface
 import { Boxes, HeartHandshake, Lightbulb } from "lucide-react";
 import SEO from "../../components/SEO/SEO.tsx";
@@ -15,7 +15,7 @@ const AboutUsPage = () => {
   const imageUrls = [
     "https://res.cloudinary.com/dfbpaq83u/image/upload/v1746118668/NovaFenix/yldksgsatzgtrb0tjeqy.jpg",
     "https://res.cloudinary.com/dfbpaq83u/image/upload/v1746118730/NovaFenix/el4v1njcsaqzuw0dgjne.jpg",
-    "https://res.cloudinary.com/dcxqkcmhd/video/upload/v1744208322/ufrawrhtjxkkre6znupj.mp4"
+    "https://res.cloudinary.com/dfbpaq83u/video/upload/v1751051500/levwpdwbypvji5wbsh9h.mp4"
   ];
 
   const contactSectionData: ContactSectionProps = {
